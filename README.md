@@ -30,9 +30,9 @@ Talk over your music like a radio DJ: start your music in any music app, hold **
 
 ## Download
 
-**[Download ToppaSound-Demo.apk](https://github.com/Sim2K/ToppaSound-Demo-Public/releases/latest/download/ToppaSound-Demo.apk)** (7.7 MB, Android 8 or newer). Not for iPhone.
+**[Download ToppaSound-Demo.apk](https://github.com/Sim2K/ToppaSound-Demo-Public/raw/main/ToppaSound-Demo.apk)** (7.7 MB, Android 8 or newer). Not for iPhone.
 
-It's also on the [Releases page](https://github.com/Sim2K/ToppaSound-Demo-Public/releases), where GitHub shows the file's SHA-256 next to it.
+It's the only file next to this page: [ToppaSound-Demo.apk](https://github.com/Sim2K/ToppaSound-Demo-Public/blob/main/ToppaSound-Demo.apk). This repo holds just this page and the app, no source code.
 
 ## How to install it, step by step
 
@@ -66,7 +66,6 @@ A checksum (SHA-256) is a fingerprint of the file. If even one byte changes, the
 
 **How to check the file:**
 
-- **Easiest:** on the [Releases page](https://github.com/Sim2K/ToppaSound-Demo-Public/releases), GitHub shows `sha256:` next to the file. It should match the number above.
 - **Windows:** open PowerShell in your Downloads folder and run
   `Get-FileHash .\ToppaSound-Demo.apk -Algorithm SHA256`
 - **Mac:** open Terminal and run
