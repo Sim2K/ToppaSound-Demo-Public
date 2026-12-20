@@ -10,7 +10,7 @@ This is the official download of the free ToppaSound demo for Android, from Sim2
 
 Someone hacked my accounts and took over my website's domain, ToppaSound.com, the home of the app I've been building. Until I have it back:
 
-- please don't visit ToppaSound.com, and don't trust anything it shows you or asks you for;
+- please don't go to ToppaSound.com until this page or [Sim2K's #HACKEDLIVE page](https://claude.ai/artifact/S6np2aejwmgSsSDsYCtRSz) says it's safe to do so, and don't trust anything it shows you or asks you for;
 - please don't email any address ending in `@toppasound.com`: mail sent there doesn't reach me right now.
 
 The whole story is being told live on X: #HACKEDLIVE on [Sim2K's X](https://x.com/sim2k).
@@ -82,7 +82,7 @@ If either number doesn't match, delete the file: it isn't the real demo.
 
 ## What to be aware of
 
-- **Only download it from this repo**, from the button on [Sim2K's #HACKEDLIVE page](https://claude.ai/artifact/S6np2aejwmgSsSDsYCtRSz), or from links on Sim2K's X and Instagram. Never download it from ToppaSound.com.
+- **Only download it from this repo**, from the button on [Sim2K's #HACKEDLIVE page](https://claude.ai/artifact/S6np2aejwmgSsSDsYCtRSz), or from links on Sim2K's X and Instagram. Never download it from ToppaSound.com, and don't go there until this page or the #HACKEDLIVE page says it's safe.
 - **If someone sends you a copy**, for example in a chat app, check the fingerprints before you open it.
 - **There's one demo:** "ToppaSound Demo", version 1.3.35 Demo, app id `uk.toppasound.app.demo`. Any other "ToppaSound" file claiming to be a newer demo isn't from me unless it's on this page.
 - **Warning signs of a fake:** the real demo never asks for accessibility access, device admin, text messages, contacts, a password or a payment, and it never asks you to install another app. If an app called ToppaSound asks for any of these, uninstall it.
