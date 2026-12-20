@@ -2,22 +2,24 @@
 
 ### Life gave me lemons. Here's the lemonade.
 
-This is the official download of the free ToppaSound demo for Android, from Sim2K.
+This is the official download of the ToppaSound demo for Android, from Sim2K.
 
-**Read the whole story on Sim2K's #HACKEDLIVE page:** [claude.ai/artifact/S6np2aejwmgSsSDsYCtRSz](https://claude.ai/artifact/S6np2aejwmgSsSDsYCtRSz) (tap **Free demo**). Its download button links here.
+**Read the whole story on Sim2K's #HACKEDLIVE page:** [claude.ai/artifact/S6np2aejwmgSsSDsYCtRSz](https://claude.ai/artifact/S6np2aejwmgSsSDsYCtRSz) (tap **ToppaSound demo**). Its download button links here.
 
-## The lemons
+## The lemons: right now, ToppaSound.com can't be trusted
 
-Someone hacked my accounts and took over my website's domain, ToppaSound.com, the home of the app I've been building. Until I have it back:
+It's my own website, and I don't want to say this. But it's the right thing to do. Someone hacked my accounts and took over my website's domain, ToppaSound.com, the home of the app I've been building. While it's out of my hands, it could be used in a bad way, and I don't want anyone hurt by it.
 
-- please don't go to ToppaSound.com until this page or [Sim2K's #HACKEDLIVE page](https://claude.ai/artifact/S6np2aejwmgSsSDsYCtRSz) says it's safe to do so, and don't trust anything it shows you or asks you for;
-- please don't email any address ending in `@toppasound.com`: mail sent there doesn't reach me right now.
+- Please don't go to ToppaSound.com until this page or [Sim2K's #HACKEDLIVE page](https://claude.ai/artifact/S6np2aejwmgSsSDsYCtRSz) says it's safe to do so, and don't trust anything it shows you or asks you for.
+- And please don't email any address ending in `@toppasound.com`: mail sent there doesn't reach me right now.
 
 The whole story is being told live on X: #HACKEDLIVE on [Sim2K's X](https://x.com/sim2k).
 
-## The lemonade
+## The lemonade: try the ToppaSound demo
 
-So instead of hiding, I'm putting the app in front of as many people as I can. The ToppaSound demo is free to try until **24 December 2026 at 12:00 UTC** (midday UK time). After that it stops working and shows a thank-you screen, and you can uninstall it.
+So I'm making the best of the worst situation. Since I have to warn you about my own website, I might as well tell you what ToppaSound is about. And I'm putting out a demo of the app, so you can test it and tell me what you think on X: [Sim2K](https://x.com/sim2k).
+
+The ToppaSound demo is yours to try until **24 December 2026 at 12:00 UTC** (midday UK time). After that it stops working and shows a thank-you screen, and you can uninstall it.
 
 ## What ToppaSound does
 
@@ -28,9 +30,9 @@ Talk over your music like a radio DJ: start your music in any music app, hold **
 - No ads, no payments, no sign-in.
 - Works best with a Bluetooth speaker or a speaker plugged into your phone.
 
-## Download
+## Get the ToppaSound demo
 
-**[Download ToppaSound-Demo.apk](https://github.com/Sim2K/ToppaSound-Demo-Public/raw/main/ToppaSound-Demo.apk)** (7.7 MB, Android 8 or newer). Not for iPhone.
+**[Download the ToppaSound demo](https://github.com/Sim2K/ToppaSound-Demo-Public/raw/main/ToppaSound-Demo.apk)** (ToppaSound-Demo.apk, 7.7 MB, Android 8 or newer). Not for iPhone.
 
 It's the only file next to this page: [ToppaSound-Demo.apk](https://github.com/Sim2K/ToppaSound-Demo-Public/blob/main/ToppaSound-Demo.apk). This repo holds just this page and the app, no source code.
 
@@ -82,15 +84,13 @@ If either number doesn't match, delete the file: it isn't the real demo.
 
 ## What to be aware of
 
-- **Only download it from this repo**, from the button on [Sim2K's #HACKEDLIVE page](https://claude.ai/artifact/S6np2aejwmgSsSDsYCtRSz), or from links on Sim2K's X and Instagram. Never download it from ToppaSound.com, and don't go there until this page or the #HACKEDLIVE page says it's safe.
+- **Only download it from this repo**, from the download button on [Sim2K's #HACKEDLIVE page](https://claude.ai/artifact/S6np2aejwmgSsSDsYCtRSz), or from links on Sim2K's X and Instagram. Never download it from ToppaSound.com, and don't go there until this page or the #HACKEDLIVE page says it's safe.
 - **If someone sends you a copy**, for example in a chat app, check the fingerprints before you open it.
 - **There's one demo:** "ToppaSound Demo", version 1.3.35 Demo, app id `uk.toppasound.app.demo`. Any other "ToppaSound" file claiming to be a newer demo isn't from me unless it's on this page.
 - **Warning signs of a fake:** the real demo never asks for accessibility access, device admin, text messages, contacts, a password or a payment, and it never asks you to install another app. If an app called ToppaSound asks for any of these, uninstall it.
 
 Downloaded from this page, with matching fingerprints, this is the genuine ToppaSound demo, built and signed by Sim2K, and it's safe to install.
 
-## Follow
+## Stay in touch
 
-[Sim2K on X](https://x.com/sim2k) · [Sim2K on Instagram](https://www.instagram.com/sim2k)
-
-Tell me what you think. That's the lemonade.
+Follow Sim2K on [X](https://x.com/sim2k) and [Instagram](https://www.instagram.com/sim2k) for news, and tell me what you think.
