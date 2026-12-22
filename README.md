@@ -6,18 +6,18 @@ This is the official download of the ToppaSound demo for Android, from Sim2K.
 
 **Read the whole story on Sim2K's #HACKEDLIVE page:** [claude.ai/artifact/S6np2aejwmgSsSDsYCtRSz](https://claude.ai/artifact/S6np2aejwmgSsSDsYCtRSz) (tap **ToppaSound demo**). Its download button links here.
 
-## The lemons: right now, ToppaSound.com can't be trusted
+## The lemons: on 19 Dec 2026, someone moved ToppaSound.com out of my account. It was moved back on 20 Dec.
 
-It's my own website, and I don't want to say this. But it's the right thing to do. Someone hacked my accounts and took over my website's domain, ToppaSound.com, the home of the app I've been building. While it's out of my hands, it could be used in a bad way, and I don't want anyone hurt by it.
+Someone hacked my accounts, and on 19 Dec 2026 my website's domain, ToppaSound.com, the home of the app I've been building, was moved out of my account.
 
-- Please don't go to ToppaSound.com until this page or [Sim2K's #HACKEDLIVE page](https://claude.ai/artifact/S6np2aejwmgSsSDsYCtRSz) says it's safe to do so, and don't trust anything it shows you or asks you for.
-- And please don't email any address ending in `@toppasound.com`: mail sent there doesn't reach me right now.
+- It was moved back into my account on 20 Dec 2026. On 22 Dec 2026 I checked it: safe to visit.
+- On 22 Dec 2026, email to `@toppasound.com` still did not reach me, so please don't write there.
 
-The whole story is being told live on X: #HACKEDLIVE on [Sim2K's X](https://x.com/sim2k).
+The whole story has been told on X since 19 Dec 2026: #HACKEDLIVE on [Sim2K's X](https://x.com/sim2k).
 
 ## The lemonade: try the ToppaSound demo
 
-So I'm making the best of the worst situation. Since I have to warn you about my own website, I might as well tell you what ToppaSound is about. And I'm putting out a demo of the app, so you can test it and tell me what you think on X: [Sim2K](https://x.com/sim2k).
+So I'm making the best of the worst situation. Since I had to warn you about my own website, I might as well tell you what ToppaSound is about. And I'm putting out a demo of the app, so you can test it and tell me what you think on X: [Sim2K](https://x.com/sim2k).
 
 The ToppaSound demo is yours to try until **24 December 2026 at 12:00 UTC** (midday UK time). After that it stops working and shows a thank-you screen, and you can uninstall it.
 
@@ -84,7 +84,7 @@ If either number doesn't match, delete the file: it isn't the real demo.
 
 ## What to be aware of
 
-- **Only download it from this repo**, from the download button on [Sim2K's #HACKEDLIVE page](https://claude.ai/artifact/S6np2aejwmgSsSDsYCtRSz), or from links on Sim2K's X and Instagram. Never download it from ToppaSound.com, and don't go there until this page or the #HACKEDLIVE page says it's safe.
+- **Only download it from this repo**, from the download button on [Sim2K's #HACKEDLIVE page](https://claude.ai/artifact/S6np2aejwmgSsSDsYCtRSz), or from links on Sim2K's X and Instagram.
 - **If someone sends you a copy**, for example in a chat app, check the fingerprints before you open it.
 - **There's one demo:** "ToppaSound Demo", version 1.3.35 Demo, app id `uk.toppasound.app.demo`. Any other "ToppaSound" file claiming to be a newer demo isn't from me unless it's on this page.
 - **Warning signs of a fake:** the real demo never asks for accessibility access, device admin, text messages, contacts, a password or a payment, and it never asks you to install another app. If an app called ToppaSound asks for any of these, uninstall it.
